@@ -22,6 +22,9 @@ public class Main {
         GameCharacter hero = new Mage("Merlin");
         hero.attack();
         
+        Mage mage = new Mage("UrAWizrdHarry");
+        mage.fly();
+
     }
 
 }

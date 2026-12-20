@@ -1,6 +1,6 @@
 package characters;
 
-public class Mage extends GameCharacter {
+public class Mage extends GameCharacter implements Flyable {
 
     public Mage(String name) {
         super(name, 80, 1, 45);
@@ -9,5 +9,10 @@ public class Mage extends GameCharacter {
     @Override
     public void attack() {
         System.out.println(getName() + " casts a powerful fireball for " + getDamage() + " damage!");
+    }
+
+    @Override
+    public void fly() {
+        System.out.println(getName() + " flies through the sky!");
     }
 }
