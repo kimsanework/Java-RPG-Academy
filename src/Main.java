@@ -21,6 +21,7 @@ public class Main {
         }
         GameCharacter hero = new Mage("Merlin");
         hero.attack();
+        
     }
 
 }

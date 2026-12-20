@@ -1,6 +1,6 @@
 package characters;
 
-public class GameCharacter {
+public abstract class GameCharacter {
     private String name;
     private int health;
     private int level;
@@ -28,9 +28,7 @@ public class GameCharacter {
             this.level = level;
             this.damage = damage;
     }
-        public void attack() {
-            System.out.println(name + " attacks for " + damage + " damage!");
-        }
+        public abstract void attack();
 
         public void takeDamage(int damageAmount) {
             health = health - damageAmount;
