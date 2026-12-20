@@ -16,4 +16,8 @@ public class Warrior extends GameCharacter {
     // Warrior-objekt kan holde referanse til et Weapon-objekt
     private Weapon weapon;
 
+    public void setWeapon(Weapon weapon) {
+        this.weapon = weapon;
+    }
+
 }

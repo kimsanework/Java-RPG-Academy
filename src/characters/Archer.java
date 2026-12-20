@@ -9,7 +9,7 @@ public class Archer extends GameCharacter implements Flyable{
 
     @Override
     public void attack() {
-        System.out.println(getName() + " fires an arrow for " + getDamage() + " damage!");
+        System.out.println(getName() + " draws the " + weapon.getName() + " and fires an arrow for " + weapon.getDamage() + " damage!");
     }
 
     @Override

@@ -3,13 +3,10 @@ import characters.GameCharacter;
 import characters.Mage;
 import characters.Warrior;
 import characters.Flyable;
+import characters.Weapon;
 
 public class Main {
     public static void main(String[] args) {
-        Warrior warrior = new Warrior("Beanman");
-        System.out.println(warrior.getHealth());
-        warrior.setHealth(100);
-        System.out.println(warrior.getHealth());
 
         GameCharacter[] party = {
                 new Warrior("Arthas"),
@@ -29,13 +26,19 @@ public class Main {
             character.fly();
         }
 
-
         GameCharacter hero = new Mage("Merlin");
         hero.heal(10);
 
         Mage mage = new Mage("UrAWizrdHarry");
         mage.fly();
 
+        Warrior warrior = new Warrior("Beanman");
+        warrior.attack();
+        //System.out.println(warrior.getHealth());
+        //warrior.setHealth(100);
+        //System.out.println(warrior.getHealth());
+        warrior.setWeapon(new Weapon("Legendary Sword", 75));
+        warrior.attack();
     }
 
 }
