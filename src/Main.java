@@ -18,7 +18,7 @@ public class Main {
         };
 
         for (GameCharacter character : party) {
-            character.heal(10);
+            character.attack();
         }
 
         Flyable[] flyingCharacters = {
@@ -31,7 +31,7 @@ public class Main {
 
 
         GameCharacter hero = new Mage("Merlin");
-        hero.attack();
+        hero.heal(10);
 
         Mage mage = new Mage("UrAWizrdHarry");
         mage.fly();

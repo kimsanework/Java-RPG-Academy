@@ -4,6 +4,7 @@ public class Archer extends GameCharacter implements Flyable{
 
     public Archer(String name) {
         super(name, 100,1,35);
+        this.weapon = new Weapon("Longbow",30);
     }
 
     @Override
@@ -15,4 +16,5 @@ public class Archer extends GameCharacter implements Flyable{
     public void fly() {
         System.out.println(getName() + " flies through the sky!");
     }
+    private Weapon weapon;
 }
