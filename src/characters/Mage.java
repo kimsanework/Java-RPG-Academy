@@ -8,6 +8,6 @@ public class Mage extends GameCharacter {
 
     @Override
     public void attack() {
-        System.out.println(name + " casts a powerful fireball for " + damage + " damage!");
+        System.out.println(getName() + " casts a powerful fireball for " + getDamage() + " damage!");
     }
 }

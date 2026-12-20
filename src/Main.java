@@ -5,6 +5,11 @@ import characters.Warrior;
 
 public class Main {
     public static void main(String[] args) {
+        Warrior warrior = new Warrior("Beanman");
+        System.out.println(warrior.getHealth());
+        warrior.setHealth(100);
+        System.out.println(warrior.getHealth());
+
         GameCharacter[] party = {
                 new Warrior("Arthas"),
                 new Mage("Gandalf"),
@@ -17,5 +22,6 @@ public class Main {
         GameCharacter hero = new Mage("Merlin");
         hero.attack();
     }
+
 }
 

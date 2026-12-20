@@ -1,10 +1,26 @@
 package characters;
 
 public class GameCharacter {
-    String name;
-    int health;
-    int level;
-    int damage;
+    private String name;
+    private int health;
+    private int level;
+    private int damage;
+
+        public String getName() {
+            return name;
+        }
+        public int getHealth() {
+            return health;
+        }
+        public void setHealth(int health) {
+            if (health >= 0 && health <= 150) {
+                this.health = health;
+            }
+        }
+
+        public int getDamage() {
+            return damage;
+        }
 
         public GameCharacter(String name, int health, int level, int damage) {
             this.name = name;

@@ -8,6 +8,6 @@ public class Warrior extends GameCharacter {
 
     @Override
     public void attack() {
-        System.out.println(name + " swings a mighty sword for " + damage + " damage!");
+        System.out.println(getName() + " swings a mighty sword for " + getDamage() + " damage!");
     }
 }

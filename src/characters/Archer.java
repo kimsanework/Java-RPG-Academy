@@ -8,6 +8,6 @@ public class Archer extends GameCharacter{
 
     @Override
     public void attack() {
-        System.out.println(name + " fires an arrow for " + damage + " damage!");
+        System.out.println(getName() + " fires an arrow for " + getDamage() + " damage!");
     }
 }
