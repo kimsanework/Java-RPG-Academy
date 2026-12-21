@@ -6,6 +6,7 @@ public class Mage extends GameCharacter implements Flyable {
         super(name, 80, 1, 45);
     }
 
+    // @Override forteller Java at vi ønsker å erstatte metoden som allerede finnes i foreldreklassen
     @Override
     public void attack() {
         System.out.println(getName() + " casts a powerful fireball for " + getDamage() + " damage!");
