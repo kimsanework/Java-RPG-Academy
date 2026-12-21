@@ -5,11 +5,13 @@ public class Warrior extends GameCharacter {
 
     // Inventory som kan inneholde flere Weapon-objekter
     private ArrayList<Weapon> inventory = new ArrayList<>();
+    private ArrayList<Weapon> equippedWeapon = new ArrayList<>();
 
     public Warrior(String name) {
         super(name, 150, 1 ,30);
         // Legger Battle Axe inn i inventaret
         inventory.add(new Weapon("Battle Axe", 45));
+        equippedWeapon.add(new Weapon("Battle Axe", 45));
     }
 
     public void addWeapon(Weapon weapon) {
@@ -53,7 +55,7 @@ public class Warrior extends GameCharacter {
     @Override
     public void attack() {
         if (inventory.isEmpty()) {
-            System.out.println(getName() + "Has no weapons to attack with!");
+            System.out.println(getName() + " has no weapons to attack with!");
             return;
         }
         Weapon weapon = inventory.get(0);
