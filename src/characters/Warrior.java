@@ -1,23 +1,22 @@
 package characters;
+import java.util.ArrayList;
 
 public class Warrior extends GameCharacter {
 
+    // Inventory som kan inneholde flere Weapon-objekter
+    private ArrayList<Weapon> inventory = new ArrayList<>();
+
     public Warrior(String name) {
         super(name, 150, 1 ,30);
-        // Oppretter Warrior sitt eget våpen når karakteren opprettes
-        this.weapon = new Weapon("Battle Axe", 45);
+        // Legger Battle Axe inn i inventaret
+        inventory.add(new Weapon("Battle Axe", 45));
+
+        System.out.println(inventory.size());
     }
 
     @Override
     public void attack() {
-        System.out.println(getName() + " attacks with " + weapon.getName() + " for " + weapon.getDamage() + " damage!");
-    }
-
-    // Warrior-objekt kan holde referanse til et Weapon-objekt
-    private Weapon weapon;
-
-    public void setWeapon(Weapon weapon) {
-        this.weapon = weapon;
+        //System.out.println(getName() + " attacks with " + weapon.getName() + " for " + weapon.getDamage() + " damage!");
     }
 
 }

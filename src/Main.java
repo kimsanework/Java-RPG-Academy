@@ -7,7 +7,7 @@ import characters.Weapon;
 
 public class Main {
     public static void main(String[] args) {
-
+        /*
         GameCharacter[] party = {
                 new Warrior("Arthas"),
                 new Mage("Gandalf"),
@@ -32,13 +32,16 @@ public class Main {
         Mage mage = new Mage("UrAWizrdHarry");
         mage.fly();
 
-        Warrior warrior = new Warrior("Beanman");
+        Warrior warrior = new Warrior("Beanman_0");
         warrior.attack();
         //System.out.println(warrior.getHealth());
         //warrior.setHealth(100);
         //System.out.println(warrior.getHealth());
-        warrior.setWeapon(new Weapon("Legendary Sword", 75));
+        //warrior.setWeapon(new Weapon("Legendary Sword", 75));
         warrior.attack();
+    */
+        Warrior warrior = new Warrior("Beanman")
+
     }
 
 }
