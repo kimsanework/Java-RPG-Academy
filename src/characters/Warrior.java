@@ -11,7 +11,7 @@ public class Warrior extends GameCharacter {
         super(name, 150, 1 ,30);
         // Legger Battle Axe inn i inventaret
         inventory.add(new Weapon("Battle Axe", 45));
-        equippedWeapon.add(new Weapon("Battle Axe", 55));
+        equippedWeapon.add(new Weapon("Battle Axe", 45));
     }
 
     public void addWeapon(Weapon weapon) {
